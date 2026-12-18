@@ -1,0 +1,24 @@
+{
+  "name": "tabby-copy-password",
+  "version": "1.0.0",
+  "description": "Adds 'Copy password' to the tab right-click menu for SSH sessions",
+  "main": "dist/index.js",
+  "keywords": [
+    "tabby-plugin"
+  ],
+  "author": "faridsenpai",
+  "license": "MIT",
+  "peerDependencies": {
+    "@angular/core": "*",
+    "tabby-core": "*",
+    "tabby-ssh": "*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a-man-has-noname/tabby-copy-password.git"
+  },
+  "homepage": "https://github.com/a-man-has-noname/tabby-copy-password#readme",
+  "bugs": {
+    "url": "https://github.com/a-man-has-noname/tabby-copy-password/issues"
+  }
+}

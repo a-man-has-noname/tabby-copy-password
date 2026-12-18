@@ -20,5 +20,8 @@
   "homepage": "https://github.com/a-man-has-noname/tabby-copy-password#readme",
   "bugs": {
     "url": "https://github.com/a-man-has-noname/tabby-copy-password/issues"
-  }
+  },
+  "files": [
+    "dist"
+  ]
 }
